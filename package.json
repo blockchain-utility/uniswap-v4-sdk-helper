@@ -1,0 +1,6 @@
+{
+  "name": "uniswap-v4-sdk-helper",
+  "version": "1.0.0",
+  "description": "uniswap-v4-sdk-helper — npm package",
+  "main": "index.js"
+}
